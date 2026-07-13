@@ -1,0 +1,66 @@
+{
+  "name": "cortex-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Enterprise AI analytics dashboard UI built with React, TypeScript, Vite, Recharts, and an accessible design system.",
+  "license": "MIT",
+  "author": "Mohit Khairanar",
+  "homepage": "https://mohitkhairanar-max.github.io/Cortex-Dashboard/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohitkhairanar-max/Cortex-Dashboard.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "ci": "npm run lint && npm run format:check && npm run test:run && npm run build"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.1",
+    "date-fns": "^4.1.0",
+    "lucide-react": "^1.24.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.62.0",
+    "react-is": "^19.2.7",
+    "react-router-dom": "^7.8.2",
+    "recharts": "^3.1.2",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^6.0.3",
+    "axe-core": "^4.10.3",
+    "eslint": "^10.7.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "globals": "^17.7.0",
+    "jsdom": "^29.1.1",
+    "prettier": "^3.6.2",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "^8.42.0",
+    "vite": "^8.1.4",
+    "vitest": "^4.1.10",
+    "vitest-axe": "^0.1.0"
+  }
+}
